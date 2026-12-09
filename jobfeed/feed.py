@@ -89,7 +89,7 @@ def search(jobs, city=None, role_contains=None, fresher_only=True):
     ]
 
 
-def sort(jobs, descending=True):
+def sort_jobs(jobs, descending=True):
     return sorted(
         jobs or [],
         key=lambda e: (e.get("posted_on") or ""),
