@@ -35,4 +35,8 @@ We run our own hidden tests on your code, so please keep the function names abov
 - `min_years` takes the first number, so a reversed range like `5-0 years` gives 5 instead of 0. The lowest number should be chosen.
 - `min_years` reads `"6 months"` as 6 years instead of under 1 year.
 - Dedupe keeps the first listing. If the same company, title and city appear as `5+ years` and then `Fresher`, the fresher post is hidden (13 in current data, e.g. J110, J125, J141). Not fixed: keeping the fresher listing means dedupe has to know about freshers, which needs a new parameter, and ISSUE.md says not to change function signatures.
+- Sort on mixed type dates needs fix.
 
+## Search and sort:
+- created as separate functions as it is development rule that a function should do only one thing, and to be named according to what it does. 
+- The search and sort are called in the API.
