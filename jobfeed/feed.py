@@ -1,4 +1,4 @@
-"""Tiny job feed for freshers. Read data/jobs.json, clean it and filter it."""
+"""Tiny job feed for freshers. Read data/jobs.json, clean it, and filter it."""
 import json
 import re
 
